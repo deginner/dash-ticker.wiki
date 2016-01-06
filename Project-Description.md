@@ -4,4 +4,9 @@ A ticker service that provides quotes for <fiat>/DASH pair(s). Initially only th
 
 ## API
 
-A single route must be implemented under `v1/ticker/USD_DASH` and return data in JSON format. The returned data must contain at a minimum the fields `bid` (integer representing USD cents), `ask` (integer representing USD cents), `updatetime` (unix timestamp regarding when this quote was defined), and `market` set to `USD_DASH`. 
+A single route must be implemented under `v1/ticker/USD_DASH` and return data in JSON format. The returned data must contain at a minimum the following fields:
+
+* `bid` (integer representing USD cents)
+* `ask` (integer representing USD cents)
+* `updatetime` (unix timestamp regarding when this quote was defined)
+* `market` set to `USD_DASH`. 
