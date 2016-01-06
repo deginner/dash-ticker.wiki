@@ -9,4 +9,6 @@ A single route must be implemented under `v1/ticker/USD_DASH` and return data in
 * `bid` (integer representing USD cents)
 * `ask` (integer representing USD cents)
 * `updatetime` (unix timestamp regarding when this quote was defined)
-* `market` set to `USD_DASH`. 
+* `market` set to `USD_DASH`.
+
+In the future this may be extended to list `bid` and `ask` for different transaction sizes, which must then be implemented under `v2/ticker/USD_DASH`.
