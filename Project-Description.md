@@ -1,6 +1,6 @@
 ## About
 
-A ticker service that provides quotes for \<fiat\>/DASH pair(s). Initially only the USD/DASH pair will be supported by combining a ticker service that provides USD/BTC quotes and another that provides BTC/DASH quotes. Extending this to other <fiat>/DASH pairs would require a service to provide other <fiat>/BTC pairs.
+A ticker service that provides quotes for \<fiat\>/DASH pair(s). Initially only the USD/DASH pair will be supported by combining a ticker service that provides USD/BTC quotes and another that provides BTC/DASH quotes. Extending this to other \<fiat\>/DASH pairs would require a service to provide other \<fiat\>/BTC pairs.
 
 ## API
 
