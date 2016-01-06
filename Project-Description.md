@@ -19,3 +19,5 @@ In the future this may be extended to list `bid` and `ask` for different transac
 * Use the lowestAsk and highestBid returned from `https://poloniex.com/public?command=returnTicker` under the key "BTC_DASH" for the BTC/DASH rate;
 * Combine the tickers to produce a USD/DASH rate;
 * Convert the results to integers representing USD cents and return that.
+
+Both Coinapult and Poloniex support websocket for listening to ticker changes, the preference is to use that instead of polling these services to get the latest rates (but if that is not reliable, or if it's easier during initial testing, polling may be used). The latest rates must be cached by the server so clients consulting the API get an immediate, and accurate, reply. If the rate is too old the server may refuse to answer client.
