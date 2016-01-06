@@ -12,3 +12,10 @@ A single route must be implemented under `v1/ticker/USD_DASH` and return data in
 * `market` set to `USD_DASH`.
 
 In the future this may be extended to list `bid` and `ask` for different transaction sizes, which must then be implemented under `v2/ticker/USD_DASH`.
+
+#### Suggestions for implementation
+
+* Use the small level returned from `https://api.coinapult.com/api/ticker` as the USD/BTC rate;
+* Use the lowestAsk and highestBid returned from `https://poloniex.com/public?command=returnTicker` under the key "BTC_DASH" for the BTC/DASH rate;
+* Combine the tickers to produce a USD/DASH rate;
+* Convert the results to integers representing USD cents and return that.
